@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, initial-scale=1.0" />
+<title>淘宝/抖店 3:4 带字主图模板</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1080px;
+    height: 1440px;
+    font-size: 16px;
+    overflow: hidden;
+    background: #f5f2ed;
+    font-family: "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    overflow: hidden;
+  }
+  .bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1440px;
+    object-fit: cover;
+    object-position: center;
+  }
+  /* 顶部柔光渐变，仅覆盖上方文字留白区，绝不脏化商品主体 */
+  .top-scrim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 410px;
+    background: linear-gradient(180deg, rgba(255, 252, 248, 0.92) 0%, rgba(255, 252, 248, 0.72) 55%, rgba(255, 252, 248, 0) 100%);
+  }
+  /* 顶部安全区布局：严格控制在总面积 22% 以内，防牛皮癣 */
+  .header-band {
+    position: absolute;
+    top: 56px;
+    left: 64px;
+    right: 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .store-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 22px;
+    border-radius: 999px;
+    background: {{ACCENT_COLOR}};
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  .sub-tag {
+    font-size: 28px;
+    font-weight: 600;
+    color: #5a534c;
+    letter-spacing: 1px;
+  }
+  .headline {
+    margin: 0;
+    font-size: 86px;
+    line-height: 1.12;
+    font-weight: 900;
+    color: #1f1c19;
+    letter-spacing: -1px;
+    word-break: keep-all;
+  }
+  .points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .point-pill {
+    padding: 10px 24px;
+    border-radius: 12px;
+    background: rgba(31, 28, 25, 0.08);
+    color: #2b2622;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  /* 底部价格条：位于底部 12% 手淘角标安全区之上 */
+  .price-bar {
+    position: absolute;
+    left: 64px;
+    bottom: 186px;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 16px 32px;
+    border-radius: 18px;
+    background: rgba(31, 28, 25, 0.86);
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  }
+  .price-bar.hidden {
+    display: none;
+  }
+  .price-label {
+    font-size: 30px;
+    font-weight: 600;
+    color: #f6d3a0;
+  }
+  .price-num {
+    font-size: 62px;
+    font-weight: 900;
+    line-height: 1;
+    color: #ffffff;
+  }
+  .price-sub {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffd86b;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-photo" src="{{IMAGE_SRC}}" alt="" />
+    <div class="top-scrim"></div>
+    <div class="header-band">
+      <div class="top-row">
+        <span class="store-badge">{{BADGE_TEXT}}</span>
+        <span class="sub-tag">{{STORE_TAG}}</span>
+      </div>
+      <h1 class="headline">{{TITLE}}</h1>
+      <div class="points">{{SUB_POINTS_HTML}}</div>
+    </div>
+    <div class="price-bar {{PRICE_HIDDEN_CLASS}}">
+      <span class="price-label">{{PRICE_LABEL}}</span>
+      <span class="price-num">{{PRICE_VALUE}}</span>
+      <span class="price-sub">{{PRICE_PROMO}}</span>
+    </div>
+  </div>
+</body>
+</html>

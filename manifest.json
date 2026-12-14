@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "active_version": "0.5.1",
+  "active_version": "0.5.2",
   "min_bootstrap_version": "1.0.0",
   "verified_date": "2026-12-15",
   "files": {
     "common/authorization-and-records.md": "20d245d35527a3e575408ef79456a38c02925499da44a29fad648a325ec8cdcf",
-    "common/shop-profile.md": "57468e72cd08370e808a32cd613cb0775ade6b5689147f3c377edea1519ef415",
+    "common/shop-profile.md": "bf8087532b04b6285fa2fbfa5424485e8aee603b63963da9b558cfc2ad05e401",
     "common/task-intake.md": "37e7713c5dbae565bf4d63fcc8fff77d910602bb102938d76dc3a935dc36edad",
     "common/weekly-operating-loop.md": "4ca505b7914e5d8a37f992d82b0e003fccdf3257d1427684d25852ce98232f5d",
-    "core.md": "e800ee459ec504e9b31627940f4b7bea66e5851175ea23f0e40012eced969b59",
+    "core.md": "256fef7b5c903176f9739c275bae79520990094bd5531821b74d4cf1b093fefb",
     "packs/competitor-research.md": "fdae909ba6f720f3d18ef103d47142f20ece8f226606113160255e25dacc6304",
     "packs/customer-reviews.md": "8efd265b51a1e3dcc39acbd0b5e88daef70ffb014a01cf1ac844904726254c52",
     "packs/product-images.md": "fa263f88b3f35b547149c4a297b9930dda118a90260cffe81e982d050cabbfe6",

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, initial-scale=1.0" />
+<title>小红书 3:4 爆款大字种草封面模板</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1080px;
+    height: 1440px;
+    font-size: 16px;
+    overflow: hidden;
+    background: #1a1816;
+    font-family: "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    overflow: hidden;
+  }
+  .bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1440px;
+    object-fit: cover;
+    object-position: center;
+  }
+  .top-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 480px;
+    background: linear-gradient(180deg, rgba(16, 14, 12, 0.72) 0%, rgba(16, 14, 12, 0.32) 60%, rgba(16, 14, 12, 0) 100%);
+  }
+  .bottom-gradient {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 360px;
+    background: linear-gradient(0deg, rgba(16, 14, 12, 0.76) 0%, rgba(16, 14, 12, 0.25) 60%, rgba(16, 14, 12, 0) 100%);
+  }
+  /* 严格落在小红书中央 80% 安全区内（上下左右留 >=108px） */
+  .safe-top {
+    position: absolute;
+    top: 144px;
+    left: 108px;
+    right: 108px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .kicker {
+    display: inline-block;
+    padding: 10px 26px;
+    border-radius: 10px;
+    background: {{ACCENT_COLOR}};
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  }
+  .headline {
+    margin: 0;
+    font-size: 98px;
+    line-height: 1.14;
+    font-weight: 900;
+    color: #ffffff;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.55), 0 2px 4px rgba(0, 0, 0, 0.75);
+    letter-spacing: 1px;
+  }
+  .safe-bottom {
+    position: absolute;
+    bottom: 168px;
+    left: 108px;
+    right: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .sub-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .point-pill {
+    padding: 12px 26px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #1f1c19;
+    font-size: 32px;
+    font-weight: 800;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  }
+  .price-chip {
+    padding: 12px 28px;
+    border-radius: 14px;
+    background: #ffe05d;
+    color: #1c1712;
+    font-size: 40px;
+    font-weight: 900;
+    white-space: nowrap;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+  }
+  .price-chip.hidden {
+    display: none;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-photo" src="{{IMAGE_SRC}}" alt="" />
+    <div class="top-gradient"></div>
+    <div class="bottom-gradient"></div>
+    <div class="safe-top">
+      <span class="kicker">{{BADGE_TEXT}}</span>
+      <h1 class="headline">{{TITLE}}</h1>
+    </div>
+    <div class="safe-bottom">
+      <div class="sub-pills">{{SUB_POINTS_HTML}}</div>
+      <div class="price-chip {{PRICE_HIDDEN_CLASS}}">{{PRICE_VALUE}}</div>
+    </div>
+  </div>
+</body>
+</html>
