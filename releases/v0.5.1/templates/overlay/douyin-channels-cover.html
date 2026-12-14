@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, initial-scale=1.0" />
+<title>抖音 9:16 兼顾主页 3:4 与视频号 6:7 双安全区封面模板</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1080px;
+    height: 1920px;
+    font-size: 16px;
+    overflow: hidden;
+    background: #111111;
+    font-family: "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+  }
+  .bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+    object-fit: cover;
+    object-position: center;
+  }
+  /* 核心安全区盒子：位于 y=420..1500（1080x1080 居中交集内），同时不被抖音主页3:4、视频号6:7/1:1转发卡片和右侧互动按钮裁切 */
+  .center-safe-band {
+    position: absolute;
+    top: 430px;
+    left: 90px;
+    right: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 10px 26px;
+    border-radius: 10px;
+    background: {{ACCENT_COLOR}};
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 800;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
+  }
+  .headline-box {
+    padding: 20px 30px;
+    border-radius: 18px;
+    background: rgba(15, 14, 13, 0.62);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+  .headline {
+    margin: 0;
+    font-size: 86px;
+    line-height: 1.15;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 1px;
+  }
+  .sub-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+  }
+  .point-pill {
+    padding: 10px 24px;
+    border-radius: 10px;
+    background: #ffe05d;
+    color: #181410;
+    font-size: 34px;
+    font-weight: 900;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  }
+  .price-chip {
+    padding: 10px 26px;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #d93829;
+    font-size: 40px;
+    font-weight: 900;
+  }
+  .price-chip.hidden {
+    display: none;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-photo" src="{{IMAGE_SRC}}" alt="" />
+    <div class="center-safe-band">
+      <span class="badge">{{BADGE_TEXT}}</span>
+      <div class="headline-box">
+        <h1 class="headline">{{TITLE}}</h1>
+      </div>
+      <div class="sub-row">
+        {{SUB_POINTS_HTML}}
+        <span class="price-chip {{PRICE_HIDDEN_CLASS}}">{{PRICE_VALUE}}</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
