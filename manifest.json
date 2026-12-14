@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "active_version": "0.5.0",
+  "min_bootstrap_version": "1.0.0",
+  "verified_date": "2026-12-15",
+  "files": {
+    "common/authorization-and-records.md": "20d245d35527a3e575408ef79456a38c02925499da44a29fad648a325ec8cdcf",
+    "common/shop-profile.md": "0b00ec24d4f2c052665b46379ceae36bf8e422cb27cbadd0f485676c64f30379",
+    "common/task-intake.md": "37e7713c5dbae565bf4d63fcc8fff77d910602bb102938d76dc3a935dc36edad",
+    "common/weekly-operating-loop.md": "4ca505b7914e5d8a37f992d82b0e003fccdf3257d1427684d25852ce98232f5d",
+    "core.md": "e800ee459ec504e9b31627940f4b7bea66e5851175ea23f0e40012eced969b59",
+    "packs/competitor-research.md": "fdae909ba6f720f3d18ef103d47142f20ece8f226606113160255e25dacc6304",
+    "packs/customer-reviews.md": "8efd265b51a1e3dcc39acbd0b5e88daef70ffb014a01cf1ac844904726254c52",
+    "packs/product-images.md": "de9b7a8527769445b0c581a18da4fed4c47bd0b32ba9630c23beed5d11c3c13c",
+    "packs/product-listing.md": "ebc7e345832890e521910991bc2afa5ddfb06558cd6af839b5e5db748cc19aee",
+    "packs/product-selection.md": "6ca5bae842aeeb0f785cf9e05fd262393a3079ca166eb3afff96dc9d2dc0a42d",
+    "packs/short-video.md": "b857571026384adfdb16ce6738916385f671398ea496a8d615dcb33a7ca4a9c9",
+    "packs/social-content.md": "01433e776ce9fd00f2271312d7e9a54c3af755800ea07109b1d29a6a675f2942",
+    "packs/store-backend.md": "2048e205cce1d6630f9ccb60a8ad18a2a57f2cf4070f81accc8d8f0add28f82c",
+    "packs/weekly-review.md": "72ea8848cf3810e381301548737c660a5512586b63935ff091735cb702ae6bc8",
+    "specs/platform-specs.json": "3e4822cd503bca71f1259c66aae06ae9851b6c79701f0f365e6e908dd2d877ef",
+    "templates/overlay/douyin-channels-cover.html": "388418a9481ab93a90cd992073bf90e02b36e5127aa39e4b7e7962a988dbb3ea",
+    "templates/overlay/taobao-main-3x4.html": "e23d438387195b3affc3873d91793b75d929d210080ea31f78f9f0428aff64f7",
+    "templates/overlay/xhs-cover-3x4.html": "3d25804c5173b5adc463ee30dd0c5637e6f82c0bfff17327f2bcfbde17483237"
+  }
+}
